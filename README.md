@@ -116,7 +116,7 @@ The integration is restricted to an experimental empty-road AWSIM demo scope. Th
 | BASELINE_CONTEXT | 122 | 15.82% |
 | **Total** | **771** | **100%** |
 
-PPO-based trajectories were selected in **84.2%** of the counted cycles, while the native planner handled the remaining **15.8%**. These figures come from the terminal counters of one successful driving demonstration. Initial baseline-only and READY cycles are excluded. No complete rosbag was retained for this run, and the figures are not an overall success rate or a safety metric.
+PPO-based trajectories were selected in **84.2%** of the counted cycles, while the native planner handled the remaining **1```5.8%**. These figures come from the terminal counters of one successful driving demonstration. Initial baseline-only and READY cycles are excluded. No complete rosbag was retained for this run, and the figures are not an overall success rate or a safety metric.
 
 ### Integration Challenges and Troubleshooting
 
@@ -200,5 +200,4 @@ The inference node accepts `model_dir`, `checkpoint`, `model_python`, and `map_f
 - Training reproducibility and performance across multiple seeds and scenarios require additional evaluation.
 
 The code is intended for research simulation only and is not suitable for deployment on real vehicles.
-```
 
