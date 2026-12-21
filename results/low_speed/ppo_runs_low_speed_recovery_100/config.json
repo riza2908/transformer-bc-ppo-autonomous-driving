@@ -1,0 +1,14 @@
+{
+  "bc_checkpoint": "best_transformer_low_speed_recovery.pth",
+  "episodes": 100,
+  "rollout_steps": 1024,
+  "eval_every": 20,
+  "eval_episodes": 20,
+  "eval_seed": 30000,
+  "density": 1.0,
+  "actor_lr": 5e-06,
+  "recovery_prob": 0.5,
+  "seed": 20000,
+  "output_dir": "ppo_runs_low_speed_recovery_100",
+  "render": false
+}

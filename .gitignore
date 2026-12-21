@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.vscode/
+build/
+install/
+log/
+data/
+*.npz
+*.db3
+*.mcap
+*.tar.gz
+*.pth
+*.pt

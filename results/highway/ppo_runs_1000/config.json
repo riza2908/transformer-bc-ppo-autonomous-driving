@@ -1,0 +1,14 @@
+{
+  "bc_checkpoint": "best_transformer.pth",
+  "episodes": 1000,
+  "rollout_steps": 1024,
+  "eval_every": 50,
+  "eval_episodes": 30,
+  "eval_seed": 42,
+  "vehicles": 30,
+  "density": 1.0,
+  "actor_lr": 1e-05,
+  "seed": 1000,
+  "output_dir": "ppo_runs_1000",
+  "render": false
+}
