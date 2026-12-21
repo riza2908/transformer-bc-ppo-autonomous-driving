@@ -18,6 +18,16 @@ The project was developed in three stages:
 2. Low-speed model adaptation with mixed-traffic and lane-recovery scenarios.
 3. ROS 2 integration of the low-speed model with Autoware and AWSIM.
 
+## Repository Structure
+
+```text
+highway/                 High-speed training and evaluation
+low_speed/               Low-speed training and evaluation
+autoware_integration/     ROS 2 inference and trajectory supervision
+results/                 Selected weights, CSV logs, configurations and plots
+demo/                    AWSIM demonstration video and preview
+```
+
 ## System Architecture
 
 ```mermaid
@@ -190,17 +200,5 @@ The inference node accepts `model_dir`, `checkpoint`, `model_python`, and `map_f
 - Training reproducibility and performance across multiple seeds and scenarios require additional evaluation.
 
 The code is intended for research simulation only and is not suitable for deployment on real vehicles.
-
-## Repository Structure
-
-```text
-highway/                 High-speed training and evaluation
-low_speed/               Low-speed training and evaluation
-autoware_integration/     ROS 2 inference and trajectory supervision
-results/                 Selected weights, CSV logs, configurations and plots
-demo/                    AWSIM demonstration video and preview
 ```
 
-## Author
-
-Muhammad Riza TF
